@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_3J8zIVBNbQI2R6TYvbkBan5jTIaB",
+  "orgId": "team_HwzH1WEsyvNCCgOG7gNu9tZT",
+  "projectName": "partners-w2m",
+  "settings": {
+    "createdAt": 1771925211068,
+    "framework": null,
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}

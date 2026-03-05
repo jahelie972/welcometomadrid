@@ -1,0 +1,12 @@
+{
+  "hero": {
+    "title": "Bienvenue à Madrid",
+    "subtitle": "La plateforme tout-en-un pour les francophones qui s'installent à Madrid. Quartiers, services, checklists, communauté."
+  },
+  "features": {
+    "neighborhoods": "Trouvez votre quartier idéal parmi 25 zones analysées.",
+    "services": "Prestataires de confiance pour déménagement, logement, santé...",
+    "checklists": "Suivez votre plan personnalisé pour une installation sereine.",
+    "community": "Rencontrez d'autres expatriés via les événements et le réseau."
+  }
+}

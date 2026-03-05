@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_sk7fL23EooKd0agSySYFO0cRWaWz",
+  "orgId": "team_HwzH1WEsyvNCCgOG7gNu9tZT",
+  "projectName": "public-w2m",
+  "settings": {
+    "createdAt": 1771925081760,
+    "framework": null,
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "totalRoutes": 20,
+  "publicRoutes": 20,
+  "protectedRoutes": 0,
+  "baseUrl": "https://welcometomadrid.com",
+  "siteName": "public",
+  "generatedAt": "2026-02-26T09:00:34.033Z",
+  "routeMetaTags": [
+    {
+      "path": "/bons-plans/:id",
+      "meta": {
+        "title": "Bons Plans Detail - public",
+        "description": "detail pages on public",
+        "canonical": "https://welcometomadrid.com/bons-plans/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/bons-plans",
+      "meta": {
+        "title": "Bons Plans - public",
+        "description": "Explore bons plans on public",
+        "canonical": "https://welcometomadrid.com/bons-plans",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/evenements/:id",
+      "meta": {
+        "title": "Evenements Detail - public",
+        "description": "detail pages on public",
+        "canonical": "https://welcometomadrid.com/evenements/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/evenements",
+      "meta": {
+        "title": "Evenements - public",
+        "description": "Explore evenements on public",
+        "canonical": "https://welcometomadrid.com/evenements",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/",
+      "meta": {
+        "title": "Home - public",
+        "description": "Welcome to public",
+        "canonical": "https://welcometomadrid.com/",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/mes-evenements",
+      "meta": {
+        "title": "Mes Evenements - public",
+        "description": "Explore mes evenements on public",
+        "canonical": "https://welcometomadrid.com/mes-evenements",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/mes-favoris",
+      "meta": {
+        "title": "Mes Favoris - public",
+        "description": "Explore mes favoris on public",
+        "canonical": "https://welcometomadrid.com/mes-favoris",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/mon-plan/:checklistId",
+      "meta": {
+        "title": "Mon Plan Detail - public",
+        "description": "detail pages on public",
+        "canonical": "https://welcometomadrid.com/mon-plan/:checklistId",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/mon-plan",
+      "meta": {
+        "title": "Mon Plan - public",
+        "description": "Explore mon plan on public",
+        "canonical": "https://welcometomadrid.com/mon-plan",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/404",
+      "meta": {
+        "title": "Not Found - public",
+        "description": "Explore 404 on public",
+        "canonical": "https://welcometomadrid.com/404",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/onboarding",
+      "meta": {
+        "title": "Onboarding - public",
+        "description": "Explore onboarding on public",
+        "canonical": "https://welcometomadrid.com/onboarding",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/services/partenaire/:id",
+      "meta": {
+        "title": "Partenaires Detail - public",
+        "description": "detail pages on public",
+        "canonical": "https://welcometomadrid.com/services/partenaire/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/profil",
+      "meta": {
+        "title": "Profil - public",
+        "description": "Explore profil on public",
+        "canonical": "https://welcometomadrid.com/profil",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/quartiers/:id",
+      "meta": {
+        "title": "Quartiers Detail - public",
+        "description": "detail pages on public",
+        "canonical": "https://welcometomadrid.com/quartiers/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/quartiers",
+      "meta": {
+        "title": "Quartiers - public",
+        "description": "Explore quartiers on public",
+        "canonical": "https://welcometomadrid.com/quartiers",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/services/:category",
+      "meta": {
+        "title": "Services Category - public",
+        "description": "Explore :category on public",
+        "canonical": "https://welcometomadrid.com/services/:category",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/services",
+      "meta": {
+        "title": "Services - public",
+        "description": "Explore services on public",
+        "canonical": "https://welcometomadrid.com/services",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/legal-notice",
+      "meta": {
+        "title": "Legal Notice - public",
+        "description": "Explore legal notice on public",
+        "canonical": "https://welcometomadrid.com/legal/legal-notice",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/privacy",
+      "meta": {
+        "title": "Privacy - public",
+        "description": "Explore privacy on public",
+        "canonical": "https://welcometomadrid.com/legal/privacy",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/terms",
+      "meta": {
+        "title": "Terms - public",
+        "description": "Explore terms on public",
+        "canonical": "https://welcometomadrid.com/legal/terms",
+        "robots": "index, follow"
+      }
+    }
+  ]
+}

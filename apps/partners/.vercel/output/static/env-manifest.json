@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-02-26T08:55:21.355Z",
+  "version": "1.0.0",
+  "timestamp": 1772096121355,
+  "totalVars": 10,
+  "mode": "production",
+  "variables": [
+    "VITE_APP_URL",
+    "VITE_DONOTDEV_LICENSE_KEY",
+    "VITE_STRIPE_PUBLISHABLE_KEY",
+    "VITE_SENTRY_DSN",
+    "VITE_SUPABASE_URL",
+    "VITE_SUPABASE_PUBLIC_KEY",
+    "MODE",
+    "DEV",
+    "PROD",
+    "SSR"
+  ]
+}

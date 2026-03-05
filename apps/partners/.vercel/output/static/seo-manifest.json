@@ -1,0 +1,199 @@
+{
+  "totalRoutes": 21,
+  "publicRoutes": 21,
+  "protectedRoutes": 0,
+  "baseUrl": "https://partners.w2m.com",
+  "siteName": "partners",
+  "generatedAt": "2026-02-26T08:55:21.357Z",
+  "routeMetaTags": [
+    {
+      "path": "/avis",
+      "meta": {
+        "title": "Avis - partners",
+        "description": "Explore avis on partners",
+        "canonical": "https://partners.w2m.com/avis",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/bons-plans/:id",
+      "meta": {
+        "title": "Bons Plans Edit - partners",
+        "description": "form pages on partners",
+        "canonical": "https://partners.w2m.com/bons-plans/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/bons-plans/nouveau",
+      "meta": {
+        "title": "Bons Plans New - partners",
+        "description": "Explore nouveau on partners",
+        "canonical": "https://partners.w2m.com/bons-plans/nouveau",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/bons-plans",
+      "meta": {
+        "title": "Bons Plans - partners",
+        "description": "Explore bons plans on partners",
+        "canonical": "https://partners.w2m.com/bons-plans",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/boosts/:id",
+      "meta": {
+        "title": "Boosts Detail - partners",
+        "description": "detail pages on partners",
+        "canonical": "https://partners.w2m.com/boosts/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/boosts/nouveau",
+      "meta": {
+        "title": "Boosts New - partners",
+        "description": "Explore nouveau on partners",
+        "canonical": "https://partners.w2m.com/boosts/nouveau",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/boosts",
+      "meta": {
+        "title": "Boosts - partners",
+        "description": "Explore boosts on partners",
+        "canonical": "https://partners.w2m.com/boosts",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/credits",
+      "meta": {
+        "title": "Credits - partners",
+        "description": "Explore credits on partners",
+        "canonical": "https://partners.w2m.com/credits",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/dashboard",
+      "meta": {
+        "title": "Dashboard - partners",
+        "description": "Explore dashboard on partners",
+        "canonical": "https://partners.w2m.com/dashboard",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/événements/:id",
+      "meta": {
+        "title": "Evenements Edit - partners",
+        "description": "form pages on partners",
+        "canonical": "https://partners.w2m.com/événements/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/événements/nouveau",
+      "meta": {
+        "title": "Evenements New - partners",
+        "description": "Explore nouveau on partners",
+        "canonical": "https://partners.w2m.com/événements/nouveau",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/événements",
+      "meta": {
+        "title": "Evenements - partners",
+        "description": "Explore événements on partners",
+        "canonical": "https://partners.w2m.com/événements",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/",
+      "meta": {
+        "title": "Home - partners",
+        "description": "Welcome to partners",
+        "canonical": "https://partners.w2m.com/",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/ma-fiche",
+      "meta": {
+        "title": "Ma Fiche - partners",
+        "description": "Explore ma fiche on partners",
+        "canonical": "https://partners.w2m.com/ma-fiche",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/ma-fiche/preview",
+      "meta": {
+        "title": "Ma Fiche Preview - partners",
+        "description": "Explore preview on partners",
+        "canonical": "https://partners.w2m.com/ma-fiche/preview",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/404",
+      "meta": {
+        "title": "Not Found - partners",
+        "description": "Explore 404 on partners",
+        "canonical": "https://partners.w2m.com/404",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/onboarding",
+      "meta": {
+        "title": "Onboarding - partners",
+        "description": "Explore onboarding on partners",
+        "canonical": "https://partners.w2m.com/onboarding",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/parametres",
+      "meta": {
+        "title": "Parametres - partners",
+        "description": "Explore parametres on partners",
+        "canonical": "https://partners.w2m.com/parametres",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/legal-notice",
+      "meta": {
+        "title": "Legal Notice - partners",
+        "description": "Explore legal notice on partners",
+        "canonical": "https://partners.w2m.com/legal/legal-notice",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/privacy",
+      "meta": {
+        "title": "Privacy - partners",
+        "description": "Explore privacy on partners",
+        "canonical": "https://partners.w2m.com/legal/privacy",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/terms",
+      "meta": {
+        "title": "Terms - partners",
+        "description": "Explore terms on partners",
+        "canonical": "https://partners.w2m.com/legal/terms",
+        "robots": "index, follow"
+      }
+    }
+  ]
+}

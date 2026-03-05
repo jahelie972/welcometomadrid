@@ -1,0 +1,52 @@
+{
+  "name": "w2m",
+  "version": "0.0.6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "public": "dndev co && dndev dev public",
+    "partners": "dndev co && dndev dev partners",
+    "admin": "dndev co && dndev dev admin"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.0.1",
+    "@donotdev/adv-comps": "^0.0.15",
+    "@donotdev/auth": "^0.0.16",
+    "@donotdev/billing": "^0.0.14",
+    "@donotdev/components": "^0.0.25",
+    "@donotdev/core": "^0.0.35",
+    "@donotdev/crud": "^0.0.22",
+    "@donotdev/oauth": "^0.0.14",
+    "@donotdev/supabase": "^0.0.7",
+    "@donotdev/templates": "^0.0.12",
+    "@donotdev/ui": "^0.0.22",
+    "@supabase/supabase-js": "^2.76.14",
+    "fast-glob": "^3.3.3",
+    "lucide-react": "^0.575.0",
+    "pg": "^8.19.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "shiki": "^3.23.0",
+    "valibot": "^1.2.0",
+    "zustand": "^5.0.11"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "supabase": "^2.76.15",
+    "turbo": "^2.8.10"
+  },
+  "packageManager": "bun@1.3.5",
+  "engines": {
+    "node": ">=24.0.0",
+    "bun": ">=1.3.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "entities",
+    "shared"
+  ]
+}

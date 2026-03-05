@@ -1,0 +1,43 @@
+{
+  "project": "w2m",
+  "started": "2026-02-24",
+  "sessions": [
+    {
+      "id": 1,
+      "date": "2026-02-24",
+      "phase": 0,
+      "phase_name": "BRAINSTORM",
+      "started_at": "2026-02-24T22:02:12.793Z",
+      "completed_at": "2026-02-24T22:03:10.459Z",
+      "outcome": "Complete HLD with 14 user journeys, 13 entities, business rules, permissions. 3 apps: public (PWA, free clients), partners (subscription + push credits), admin (moderation). Validated by user.",
+      "files_touched": 1,
+      "symbols_used": 0
+    },
+    {
+      "id": 2,
+      "date": "2026-02-25",
+      "phase": 2,
+      "phase_name": "ENTITIES",
+      "started_at": "2026-02-25T00:48:04.974Z",
+      "completed_at": "2026-02-25T00:58:10.881Z",
+      "outcome": "13 entities defined from HLD spec: User, Neighborhood, Partner, Review, BonPlan, Event, ChecklistTemplate, UserChecklist, RSVP, UserFavorite, ContactClick, CreditTransaction, PushCampaign. All exported from index.ts.",
+      "files_touched": 14,
+      "symbols_used": 1
+    },
+    {
+      "id": 3,
+      "date": "2026-03-03",
+      "phase": -1,
+      "phase_name": "ad-hoc",
+      "started_at": "2026-03-03T00:49:41.479Z",
+      "completed_at": "2026-03-03T00:49:41.479Z",
+      "outcome": "Ad-hoc session",
+      "files_touched": 0,
+      "symbols_used": 64,
+      "tool_calls": {
+        "search_framework": 2,
+        "complete_phase": 1
+      }
+    }
+  ]
+}

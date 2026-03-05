@@ -1,0 +1,58 @@
+{
+  "demenagement": {
+    "name": "Moving",
+    "description": "Furniture transport, boxes, logistics"
+  },
+  "logement": {
+    "name": "Housing",
+    "description": "Agencies, shared housing, long-term rental"
+  },
+  "internet_telecom": {
+    "name": "Internet / Telecom",
+    "description": "Fiber, mobile, Spanish operators"
+  },
+  "menage": {
+    "name": "Cleaning",
+    "description": "Housekeeping, maintenance, home help"
+  },
+  "bricolage_plomberie": {
+    "name": "DIY / Plumbing",
+    "description": "Repairs, installations, emergency fixes"
+  },
+  "cours_traduction": {
+    "name": "Spanish Lessons / Translation",
+    "description": "Language courses, certified translation"
+  },
+  "sante": {
+    "name": "Health",
+    "description": "French-speaking doctors, dentists, psychologists"
+  },
+  "juridique_fiscal": {
+    "name": "Legal / Tax",
+    "description": "Lawyers, gestoría, NIE, residencia"
+  },
+  "assurance_banque": {
+    "name": "Insurance / Banking",
+    "description": "Health insurance, auto, bank account"
+  },
+  "gastronomie": {
+    "name": "Gastronomy",
+    "description": "Restaurants, tapas, local markets"
+  },
+  "culture_loisirs": {
+    "name": "Culture & Leisure",
+    "description": "Museums, cinema, parks, activities"
+  },
+  "transport": {
+    "name": "Transport",
+    "description": "Metro, bus, car rental, parking"
+  },
+  "education": {
+    "name": "Education",
+    "description": "Schools, universities, childcare"
+  },
+  "autres": {
+    "name": "Other",
+    "description": "All other useful services"
+  }
+}

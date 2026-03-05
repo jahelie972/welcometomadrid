@@ -1,0 +1,98 @@
+/**
+ * src/themes.css — Welcome to Madrid — Public App
+ * Warm Mediterranean theme: terracotta + Madrid gold + warm whites
+ * Feels like: sunshine, warmth, adventure
+ */
+
+/* ===========================
+   LIGHT THEME — Mediterranean
+   =========================== */
+:root.light {
+  --theme-icon: 'Sun';
+  --theme-label: 'Mediterranean';
+  --theme-is-dark: 0;
+
+  /* Core Colors — Warm terracotta + Madrid gold */
+  --background: #fefcf9;
+  --foreground: #2c1810;
+  --primary: #e07c3e;
+  --primary-foreground: #ffffff;
+  --secondary: #fef3e2;
+  --secondary-foreground: #2c1810;
+  --accent: #f5a623;
+  --accent-foreground: #2c1810;
+
+  /* Surfaces — Warm whites and creams */
+  --muted: #f5f0eb;
+  --muted-foreground: #8c7b6f;
+  --border: #e8ddd3;
+  --input: #ffffff;
+  --ring: #e07c3e;
+  --card: #ffffff;
+  --card-foreground: #2c1810;
+  --popover: #ffffff;
+  --popover-foreground: #2c1810;
+
+  /* Status */
+  --destructive: #d32f2f;
+  --destructive-foreground: #ffffff;
+  --success: #4caf50;
+  --success-foreground: #ffffff;
+  --warning: #f5a623;
+  --warning-foreground: #2c1810;
+
+  /* Radius — Rounded, friendly */
+  --radius-interactive: 0.5rem;
+  --radius-surface: 0.75rem;
+  --radius-floating: 0.75rem;
+
+  /* Shadows — Warm terracotta-tinted, soft */
+  --shadow-color: color-mix(in oklab, #e07c3e 6%, transparent);
+  --shadow-sm: 0 1px 3px var(--shadow-color);
+  --shadow-md: 0 4px 12px var(--shadow-color);
+  --shadow-xl: 0 8px 24px var(--shadow-color);
+}
+
+/* ===========================
+   DARK THEME — Noche
+   =========================== */
+:root.dark {
+  --theme-icon: 'Moon';
+  --theme-label: 'Noche';
+  --theme-is-dark: 1;
+
+  /* Core Colors */
+  --background: #1a1210;
+  --foreground: #f5ece6;
+  --primary: #e89058;
+  --primary-foreground: #1a1210;
+  --secondary: #2a1f18;
+  --secondary-foreground: #f5ece6;
+  --accent: #f5b74e;
+  --accent-foreground: #1a1210;
+
+  /* Surfaces */
+  --muted: #231a15;
+  --muted-foreground: #a89585;
+  --border: #3d2e24;
+  --input: #231a15;
+  --ring: #e89058;
+  --card: #211812;
+  --card-foreground: #f5ece6;
+  --popover: #211812;
+  --popover-foreground: #f5ece6;
+
+  /* Status */
+  --destructive: #ef5350;
+  --destructive-foreground: #ffffff;
+  --success: #66bb6a;
+  --success-foreground: #1a1210;
+  --warning: #f5b74e;
+  --warning-foreground: #1a1210;
+
+  /* Shadows */
+  --shadow-color: color-mix(in oklab, #000000 30%, transparent);
+  --shadow-sm: 0 1px 3px var(--shadow-color);
+  --shadow-md: 0 4px 12px var(--shadow-color);
+  --shadow-xl: 0 8px 24px var(--shadow-color);
+}

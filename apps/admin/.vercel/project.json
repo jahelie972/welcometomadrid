@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_EbYuRuVMmKIpTMMQjxpgAsJZFibH",
+  "orgId": "team_HwzH1WEsyvNCCgOG7gNu9tZT",
+  "projectName": "admin-w2m",
+  "settings": {
+    "createdAt": 1771925313430,
+    "framework": null,
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}

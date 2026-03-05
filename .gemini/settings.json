@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "donotdev": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@donotdev/mcp-server@latest"
+      ],
+      "trust": true
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "totalRoutes": 27,
+  "publicRoutes": 27,
+  "protectedRoutes": 0,
+  "baseUrl": "https://admin.w2m.com",
+  "siteName": "admin",
+  "generatedAt": "2026-02-26T08:51:18.115Z",
+  "routeMetaTags": [
+    {
+      "path": "/avis/moderation",
+      "meta": {
+        "title": "Avis Moderation - admin",
+        "description": "Explore moderation on admin",
+        "canonical": "https://admin.w2m.com/avis/moderation",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/avis",
+      "meta": {
+        "title": "Avis - admin",
+        "description": "Explore avis on admin",
+        "canonical": "https://admin.w2m.com/avis",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/bons-plans/nouveau",
+      "meta": {
+        "title": "Bons Plans New - admin",
+        "description": "Explore nouveau on admin",
+        "canonical": "https://admin.w2m.com/bons-plans/nouveau",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/bons-plans",
+      "meta": {
+        "title": "Bons Plans - admin",
+        "description": "Explore bons plans on admin",
+        "canonical": "https://admin.w2m.com/bons-plans",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/campagnes/:id",
+      "meta": {
+        "title": "Campagnes Detail - admin",
+        "description": "detail pages on admin",
+        "canonical": "https://admin.w2m.com/campagnes/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/campagnes",
+      "meta": {
+        "title": "Campagnes - admin",
+        "description": "Explore campagnes on admin",
+        "canonical": "https://admin.w2m.com/campagnes",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/campagnes/validation",
+      "meta": {
+        "title": "Campagnes Validation - admin",
+        "description": "Explore validation on admin",
+        "canonical": "https://admin.w2m.com/campagnes/validation",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/checklists/:id",
+      "meta": {
+        "title": "Checklists Edit - admin",
+        "description": "form pages on admin",
+        "canonical": "https://admin.w2m.com/checklists/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/checklists/nouveau",
+      "meta": {
+        "title": "Checklists New - admin",
+        "description": "Explore nouveau on admin",
+        "canonical": "https://admin.w2m.com/checklists/nouveau",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/checklists",
+      "meta": {
+        "title": "Checklists - admin",
+        "description": "Explore checklists on admin",
+        "canonical": "https://admin.w2m.com/checklists",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/dashboard",
+      "meta": {
+        "title": "Dashboard - admin",
+        "description": "Explore dashboard on admin",
+        "canonical": "https://admin.w2m.com/dashboard",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/evenements/nouveau",
+      "meta": {
+        "title": "Evenements New - admin",
+        "description": "Explore nouveau on admin",
+        "canonical": "https://admin.w2m.com/evenements/nouveau",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/evenements",
+      "meta": {
+        "title": "Evenements - admin",
+        "description": "Explore evenements on admin",
+        "canonical": "https://admin.w2m.com/evenements",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/",
+      "meta": {
+        "title": "Home - admin",
+        "description": "Welcome to admin",
+        "canonical": "https://admin.w2m.com/",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/404",
+      "meta": {
+        "title": "Not Found - admin",
+        "description": "Explore 404 on admin",
+        "canonical": "https://admin.w2m.com/404",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/parametres",
+      "meta": {
+        "title": "Parametres - admin",
+        "description": "Explore parametres on admin",
+        "canonical": "https://admin.w2m.com/parametres",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/partenaires/:id",
+      "meta": {
+        "title": "Partenaires Detail - admin",
+        "description": "detail pages on admin",
+        "canonical": "https://admin.w2m.com/partenaires/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/partenaires",
+      "meta": {
+        "title": "Partenaires - admin",
+        "description": "Explore partenaires on admin",
+        "canonical": "https://admin.w2m.com/partenaires",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/partenaires/validation",
+      "meta": {
+        "title": "Partenaires Validation - admin",
+        "description": "Explore validation on admin",
+        "canonical": "https://admin.w2m.com/partenaires/validation",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/quartiers/:id",
+      "meta": {
+        "title": "Quartiers Edit - admin",
+        "description": "form pages on admin",
+        "canonical": "https://admin.w2m.com/quartiers/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/quartiers/nouveau",
+      "meta": {
+        "title": "Quartiers New - admin",
+        "description": "Explore nouveau on admin",
+        "canonical": "https://admin.w2m.com/quartiers/nouveau",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/quartiers",
+      "meta": {
+        "title": "Quartiers - admin",
+        "description": "Explore quartiers on admin",
+        "canonical": "https://admin.w2m.com/quartiers",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/utilisateurs/:id",
+      "meta": {
+        "title": "Utilisateurs Detail - admin",
+        "description": "detail pages on admin",
+        "canonical": "https://admin.w2m.com/utilisateurs/:id",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/utilisateurs",
+      "meta": {
+        "title": "Utilisateurs - admin",
+        "description": "Explore utilisateurs on admin",
+        "canonical": "https://admin.w2m.com/utilisateurs",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/legal-notice",
+      "meta": {
+        "title": "Legal Notice - admin",
+        "description": "Explore legal notice on admin",
+        "canonical": "https://admin.w2m.com/legal/legal-notice",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/privacy",
+      "meta": {
+        "title": "Privacy - admin",
+        "description": "Explore privacy on admin",
+        "canonical": "https://admin.w2m.com/legal/privacy",
+        "robots": "index, follow"
+      }
+    },
+    {
+      "path": "/legal/terms",
+      "meta": {
+        "title": "Terms - admin",
+        "description": "Explore terms on admin",
+        "canonical": "https://admin.w2m.com/legal/terms",
+        "robots": "index, follow"
+      }
+    }
+  ]
+}

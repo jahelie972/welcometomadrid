@@ -1,0 +1,58 @@
+{
+  "demenagement": {
+    "name": "Déménagement",
+    "description": "Transport de meubles, cartons, logistique"
+  },
+  "logement": {
+    "name": "Logement",
+    "description": "Agences, colocation, location longue durée"
+  },
+  "internet_telecom": {
+    "name": "Internet / Télécom",
+    "description": "Fibre, mobile, opérateurs espagnols"
+  },
+  "menage": {
+    "name": "Ménage",
+    "description": "Nettoyage, entretien, aide à domicile"
+  },
+  "bricolage_plomberie": {
+    "name": "Bricolage / Plomberie",
+    "description": "Réparations, installations, dépannages"
+  },
+  "cours_traduction": {
+    "name": "Cours d'espagnol / Traduction",
+    "description": "Cours de langue, traduction assermentée"
+  },
+  "sante": {
+    "name": "Santé",
+    "description": "Médecins, dentistes, psychologues francophones"
+  },
+  "juridique_fiscal": {
+    "name": "Juridique / Fiscal",
+    "description": "Avocats, gestoría, NIE, residencia"
+  },
+  "assurance_banque": {
+    "name": "Assurance / Banque",
+    "description": "Assurance santé, auto, compte bancaire"
+  },
+  "gastronomie": {
+    "name": "Gastronomie",
+    "description": "Restaurants, tapas, marchés locaux"
+  },
+  "culture_loisirs": {
+    "name": "Culture & Loisirs",
+    "description": "Musées, cinémas, parcs, activités"
+  },
+  "transport": {
+    "name": "Transport",
+    "description": "Métro, bus, location de voiture, parking"
+  },
+  "education": {
+    "name": "Éducation",
+    "description": "Écoles, universités, garde d'enfants"
+  },
+  "autres": {
+    "name": "Autres",
+    "description": "Tous les autres services utiles"
+  }
+}

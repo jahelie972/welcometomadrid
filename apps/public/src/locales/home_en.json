@@ -1,0 +1,12 @@
+{
+  "hero": {
+    "title": "Welcome to Madrid",
+    "subtitle": "The all-in-one platform for expats settling in Madrid. Neighborhoods, services, checklists, community."
+  },
+  "features": {
+    "neighborhoods": "Find your ideal neighborhood among 25 analyzed areas.",
+    "services": "Trusted providers for moving, housing, health, and more.",
+    "checklists": "Follow your personalized plan to settle smoothly.",
+    "community": "Meet other expats through events and networking."
+  }
+}

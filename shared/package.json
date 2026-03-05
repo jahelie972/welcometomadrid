@@ -1,0 +1,17 @@
+{
+  "name": "shared",
+  "version": "0.0.6",
+  "private": true,
+  "type": "module",
+  "scripts": {},
+  "dependencies": {
+    "lucide-react": "^0.575.0"
+  },
+  "peerDependencies": {
+    "@donotdev/components": "^0.0.25",
+    "@donotdev/core": "^0.0.35",
+    "react": "^19.2.4"
+  },
+  "main": "./index.ts",
+  "types": "./index.ts"
+}

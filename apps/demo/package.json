@@ -10,12 +10,12 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@donotdev/auth": "^0.0.16",
-    "@donotdev/components": "^0.0.25",
-    "@donotdev/core": "^0.0.35",
-    "@donotdev/crud": "^0.0.22",
-    "@donotdev/templates": "^0.0.16",
-    "@donotdev/ui": "^0.0.22",
+    "@donotdev/auth": "^0.0.17",
+    "@donotdev/components": "^0.0.26",
+    "@donotdev/core": "^0.0.36",
+    "@donotdev/crud": "^0.0.23",
+    "@donotdev/templates": "^0.0.18",
+    "@donotdev/ui": "^0.0.23",
     "@tanstack/react-query": "^5.90.21",
     "@tiptap/extension-placeholder": "^3.19.0",
     "@tiptap/pm": "^3.19.0",

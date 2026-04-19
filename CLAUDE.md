@@ -1,1 +1,1 @@
-Enforce AI.md
+@AGENTS.md

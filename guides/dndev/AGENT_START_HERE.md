@@ -20,9 +20,9 @@
    - `bunx create-donotdev my-app`
 3. **Open the repo in your IDE**
    - Start your IDE in that repo. Dependencies are already installed.
-4. **Enable MCP, then read AI.md and follow the flow**
+4. **Enable MCP, then read AGENTS.md and follow the flow**
    - Talk with your agent; ask it to load the MCP (Cursor: Ctrl+Shift+P → “MCP Server” → enable “donotdev”; other IDEs: see “How to enable MCP” collapsible on the Get Started page).
-   - Then have the agent read the root **`AI.md`** and this file (**`guides/dndev/AGENT_START_HERE.md`**). Follow the phases.
+   - Then have the agent read the root **`AGENTS.md`** and this file (**`guides/dndev/AGENT_START_HERE.md`**). Follow the phases.
 5. **AI helps with provider; cd there, bun install, run**
    - AI helps you choose and set up your provider (Firebase, Supabase, or custom). Then `cd` into the app directory if needed, `bun install`, and `dndev dev` / `dndev build` / `dndev deploy`.
 

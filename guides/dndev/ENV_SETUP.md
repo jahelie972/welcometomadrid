@@ -2,7 +2,7 @@
 
 **The complete onboarding flow — from `dndev init` to deployed app.**
 
-If you haven’t run `dndev init` yet, see [AGENT_START_HERE.md](./AGENT_START_HERE.md) § **Getting started (for humans)** (P0 → Install CLI → Run AI.md → Enjoy).
+If you haven’t run `dndev init` yet, see [AGENT_START_HERE.md](./AGENT_START_HERE.md) § **Getting started (for humans)** (P0 → Install CLI → Run AGENTS.md → Enjoy).
 
 ---
 
@@ -90,7 +90,7 @@ For Supabase, development runs against your Supabase project directly (or use `s
 
 Open the project in **Cursor**, **Claude Code**, **Windsurf**, or **AntiGravity**.
 
-The AI reads `AI.md` and follows the WAI-WAY protocol:
+The AI reads `AGENTS.md` and follows the WAI-WAY protocol:
 - Phase 0: Brainstorm -> produce a spec
 - Phase 1: Scaffold -> create pages
 - Phase 2: Entities -> define data models
